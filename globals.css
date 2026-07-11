@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap');
+
+body {
+  background-color: #14161B;
+  color: #E9E6DF;
+  background-image: radial-gradient(circle at 15% 0%, rgba(201, 162, 39, 0.06), transparent 45%);
+}
+
+::selection {
+  background-color: #C9A227;
+  color: #14161B;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
