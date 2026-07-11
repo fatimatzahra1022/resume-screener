@@ -1,20 +1,20 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap');
-
+ 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+ 
 body {
-  background-color: #14161B;
-  color: #E9E6DF;
-  background-image: radial-gradient(circle at 15% 0%, rgba(201, 162, 39, 0.06), transparent 45%);
+  background-color: #F7F8FA;
+  color: #1B1E24;
+  background-image: radial-gradient(circle at 15% 0%, rgba(43, 95, 173, 0.05), transparent 45%);
 }
-
+ 
 ::selection {
-  background-color: #C9A227;
-  color: #14161B;
+  background-color: #2B5FAD;
+  color: #FFFFFF;
 }
-
+ 
 .tabular {
   font-variant-numeric: tabular-nums;
 }

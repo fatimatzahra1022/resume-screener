@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
-
+ 
 export const metadata: Metadata = {
-  title: "Screen — Candidate Match Scanner",
+  title: "Candidate Checker",
   description: "Rank resumes and GitHub profiles against a job description.",
 };
-
+ 
 export default function RootLayout({
   children,
 }: {
